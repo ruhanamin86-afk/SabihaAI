@@ -16,6 +16,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Unzip Sabiha app source
+        run: unzip -o SabihaAndroidApp.zip -x ".github/*"
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
